@@ -6,8 +6,8 @@ file. The config file resides in `~/.config/gomu/config` will be sourced before
 gomu is starting up. The config file is used to set options, run shell commands,
 set custom keybindings etc.
 
-- [Basic Syntax](github.com/issadarkthing/gomu/wiki/Basic_Syntax)
-- [Command](github.com/issadarkthing/gomu/wiki/Command)
-- [Import Go Packages](github.com/issadarkthing/gomu/wiki/Import_Go_Packages)
-- [Keybinding](github.com/issadarkthing/gomu/wiki/Keybinding)
-- [Helper](github.com/issadarkthing/gomu/wiki/Helper)
+- [Basic Syntax](./Basic-Syntax.md)
+- [Command](./Command.md)
+- [Import Go Packages](./Import-Go-Packages.md)
+- [Keybinding](./Keybinding.md)
+- [Helper](./Helper.md)
