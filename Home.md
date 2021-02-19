@@ -11,3 +11,4 @@ set custom keybindings etc.
 - [[Import Go Packages]]
 - [[Keybinding]]
 - [[Helper]]
+- [[Vim]]
