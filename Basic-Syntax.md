@@ -11,6 +11,15 @@ x = 12
 List in anko is heterogenous which simply means it can store any data type.
 ```go
 x = [1, "12", { "score": 90.6 }]
+
+// both operation returns a new list
+y = [1, 2, 3] + [1, 2] // [1, 2, 3, 1, 2]
+z = [1, 2, 3] + 1 // [1, 2, 3, 1]
+
+// to mutate a list you should use += operator
+a = [1, 2, 3]
+a += 1 // [1, 2, 3, 1]
+a += [10, 10] // [1, 2, 3, 1, 10, 10]
 ```
 
 #### Map
