@@ -39,12 +39,21 @@ Event.add_hook("enter", func() {
 Event.run_hooks("new_song")
 ```
 
+Below is the list of events that you can subscribe to.
+
+- `enter`
+- `new_song`
+- `skip`
+- `play`
+- `pause`
+- `exit`
+
 #### REPL
 
 You also can use built-in REPL to test and try anko script. The REPL is bounded
 to `m` keybind.
 
-![](./repl.png)
+![](./repl.png =550x)
 
 #### Built-ins
 
