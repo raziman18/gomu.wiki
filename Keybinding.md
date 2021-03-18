@@ -35,6 +35,7 @@ Keybinds.def_g("n", func() {
     info_popup("Skipped a song")
 })
 ```
+In the above example, you simply show a popup while still able to skip a song.
 
 #### Unmap
 You can also unmap keybinding by simply passing `nil`.
@@ -42,4 +43,3 @@ You can also unmap keybinding by simply passing `nil`.
 Keybinds.def_g("alt_u", nil)
 ```
 
-In the above example, you simply show a popup while still able to skip a song.
